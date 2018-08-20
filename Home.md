@@ -2,8 +2,8 @@
 DSH.LMC is the prototype monitoring and control (M&C) system for the dish antennas of the Square Kilometer Array (SKA).
 
 ## **Resources**
-* [About the repository](AboutRepository)
-* [Software architecture](LMCArchitecture)
+* [About the repository](About Repository)
+* [Software architecture](LMC Architecture)
 * [API reference]()
 * [Guidelines for developers](Developer Guidelines)
 * [How to start?](StartHowTo)
