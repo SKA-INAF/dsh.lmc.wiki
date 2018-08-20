@@ -33,8 +33,8 @@ Add also the following paths to the PKG_CONFIG_PATH environment var:
 
 To generate the documentation you must install:
 
-* Doxygen [<www.doxygen.org/>]
-* Sphinx [<sphinx-doc.org/>] + Breathe [<http://breathe.readthedocs.org/>]
+* Doxygen [<http://www.doxygen.org/>]
+* Sphinx [<http://www.sphinx-doc.org/>] + Breathe [<http://breathe.readthedocs.org/>]
 
 To run the unit tests you must enable the `ENABLE_TEST` flag in cmake build (`cmake ... -DENABLE_TEST=ON`) and install:
 
