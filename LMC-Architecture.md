@@ -1,16 +1,16 @@
 # **LMC Software Architecture in brief**
 We briefly describe in this section the LMC Software architecture, following the notation and prescriptions given in *Documenting Software Architectures: Views and Beyond (2nd Edition) (05 October 2010) by Paul Clements, Felix Bachmann, Len Bass, et al.*. 
 
-## **1. Documentation Roadmap**##
+## **1. Documentation Roadmap**
 
-## **2. Architecture Background**##
+## **2. Architecture Background**
 
-### **2.1 Problem Background**###
+### **2.1 Problem Background**
 *Specify here the constraints that provided the significant influence over the architecture.*
 
 ...
 
-#### *2.1.1 System Overview*####
+#### *2.1.1 System Overview*
 *Specify here the general function and purpose for the system or subsystem whose architecture is described in this SAD*
 
 ![LMC_SystemContext](/uploads/0d1121609950a8002366a2003ff55f49/LMC_SystemContext.png)
