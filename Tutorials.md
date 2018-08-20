@@ -1,6 +1,6 @@
 # **How To**
 * [How to Install DSH.LMC?](Installing)
-* [How to Configure and Startup the DSH.LMC Control System?](Configure and startup)  
+* [How to Configure and Startup the DSH.LMC Control System?](ConfigureAndStartup)  
 * [How to generate logs in my DSH.LMC device?](Logging guidelines)
 
 # **Guidelines**
