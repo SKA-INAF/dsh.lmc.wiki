@@ -3,7 +3,7 @@ DSH.LMC is the prototype monitoring and control (M&C) system for the dish antenn
 
 ## **Resources**
 * [About the repository](AboutRepository)
-* [Software architecture](LMC Architecture)
+* [Software architecture](LMCArchitecture)
 * [API reference]()
 * [Guidelines for developers](Developer Guidelines)
 * [How to start?](StartHowTo)
