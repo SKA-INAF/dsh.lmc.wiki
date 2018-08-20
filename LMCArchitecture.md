@@ -13,8 +13,7 @@ We briefly describe in this section the LMC Software architecture, following the
 #### *2.1.1 System Overview*
 *Specify here the general function and purpose for the system or subsystem whose architecture is described in this SAD*
 
-![LMC_SystemContext](/uploads/0d1121609950a8002366a2003ff55f49/LMC_SystemContext.png)
-
+[[https://github.com/SKA-INAF/dsh.lmc/blob/master/share/LMC_SystemContext.png|alt=octocat]]
 
 #### *2.1.2 Goals and Context*
 *Describe here the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors*
