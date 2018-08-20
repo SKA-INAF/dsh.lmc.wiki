@@ -13,7 +13,7 @@ Here are the functionalities implemented in the LMCDevice that you can use in de
     
 We describe each one with more detail in the following sections.
 
-## **1. Standardized Logging**##
+## **1. Standardized Logging**
 This includes: 
 
 - Logging to a syslog target 
@@ -21,7 +21,7 @@ This includes:
 
 See more details in the [Logging guidelines section](Logging guidelines).
 
-## **2. Dynamic attribute management**##
+## **2. Dynamic attribute management**
 Creation and management of dynamic Tango attributes is a useful feature for LMC scopes (to support attr rules, alarm/rolled-up attributes, etc).
 Dynamic attributes can be added to a C++ Tango device as described in the [Howto: Adding dynamic attributes](http://www.tango-controls.org/resources/howto/how-add-dynamic-attributes-device-class/) section of Tango website. We experimented with this approach and found it is not very flexible. Better results can be obtained with the `yat4tango::DynamicAttributeManager` of the [YAT4Tango](http://www2.synchrotron-soleil.fr/controle/docs/yat4tango/yat4tango_html/index.html) library.
 
